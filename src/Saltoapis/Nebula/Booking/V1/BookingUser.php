@@ -10,6 +10,7 @@ use Google\Protobuf\Internal\GPBUtil;
 use Google\Protobuf\RepeatedField;
 
 /**
+ * The booking user object
  * The BookingUser resource represents a user associated with a booking.
  *
  * Generated from protobuf message <code>salto.nebula.booking.v1.BookingUser</code>
