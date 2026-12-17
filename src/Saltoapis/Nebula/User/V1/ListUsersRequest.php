@@ -36,7 +36,9 @@ class ListUsersRequest extends \Google\Protobuf\Internal\Message
      */
     protected $page_token = '';
     /**
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time > timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      *
      * Generated from protobuf field <code>string filter = 4;</code>
      */
@@ -62,7 +64,9 @@ class ListUsersRequest extends \Google\Protobuf\Internal\Message
      *           The `next_page_token` value returned from a previous `List` request, if
      *           any.
      *     @type string $filter
-     *           A filter that chooses which users to return.
+     *           A filter that chooses which users to return. For example:
+     *           `activate_time > timestamp("2026-08-10T12:30:00Z")` selects users whose
+     *           activation time is after the specified RFC 3339 timestamp.
      *     @type string $order_by
      *           How the results should be sorted.
      * }
@@ -153,7 +157,9 @@ class ListUsersRequest extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time > timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      *
      * Generated from protobuf field <code>string filter = 4;</code>
      * @return string
@@ -164,7 +170,9 @@ class ListUsersRequest extends \Google\Protobuf\Internal\Message
     }
 
     /**
-     * A filter that chooses which users to return.
+     * A filter that chooses which users to return. For example:
+     * `activate_time > timestamp("2026-08-10T12:30:00Z")` selects users whose
+     * activation time is after the specified RFC 3339 timestamp.
      *
      * Generated from protobuf field <code>string filter = 4;</code>
      * @param string $var
